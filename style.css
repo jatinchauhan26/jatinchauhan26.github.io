@@ -1225,3 +1225,213 @@ form .button-area {
 .experience .container.extra.show {
     display: flex;
 }
+
+
+
+
+/* ================================= */
+/* COMPLETE MOBILE RESPONSIVE CSS   */
+/* ================================= */
+
+@media screen and (max-width: 768px) {
+
+    /* ============================= */
+    /* PROJECT SECTION              */
+    /* ============================= */
+
+    /* Project container */
+    .work .box-container {
+        margin: 1.5rem;
+        gap: 2rem;
+    }
+
+    /* Project cards */
+    .work .box-container .box {
+        flex: 1 1 100%;
+        height: auto;
+        min-height: auto;
+        border-radius: 1rem;
+        overflow: hidden;
+
+        transition: transform 0.4s ease,
+                    box-shadow 0.4s ease;
+    }
+
+    /* Project images - always colorful */
+    .work .box-container .box img {
+        width: 100%;
+        height: 18rem;
+        object-fit: cover;
+
+        filter: none;
+        transform: none;
+        transition: none;
+    }
+
+    /* No image animation on project hover/tap */
+    .work .box-container .box:hover img,
+    .work .box-container .box:active img {
+        filter: none;
+        transform: none;
+    }
+
+    /* Project card hover animation */
+    .work .box-container .box:hover,
+    .work .box-container .box:active {
+        transform: translateY(-5px);
+        box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.2);
+    }
+
+    /* Project content always visible */
+    .work .box-container .box .content {
+        position: relative !important;
+        top: 0 !important;
+        left: 0;
+
+        height: auto;
+        min-height: auto;
+        width: 100%;
+
+        background: rgba(255, 255, 255, 0.95);
+
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* Project title */
+    .work .box-container .box .content .tag {
+        height: 4rem;
+        padding: 0 1rem;
+    }
+
+    .work .box-container .box .content .tag h3 {
+        font-size: 1.7rem;
+    }
+
+
+    /* ============================= */
+    /* PROJECT DESCRIPTION           */
+    /* ============================= */
+
+    .work .desc {
+        margin: 1.2rem;
+    }
+
+    .work .desc p {
+        font-size: 1.4rem;
+        line-height: 1.6;
+    }
+
+
+    /* ============================= */
+    /* PROJECT BUTTONS               */
+    /* ============================= */
+
+    .work .desc .btns {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+
+        width: 100%;
+        margin-top: 1.5rem;
+    }
+
+    /* View Project & Code buttons */
+    .work .desc .btns .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+
+        padding: 1.2rem 1.8rem;
+        margin: 0;
+
+        font-size: 1.4rem;
+        line-height: normal;
+
+        border-radius: 0.5rem;
+        background: #0c0c0c;
+        color: #fff;
+
+        transition: background 0.3s ease,
+                    transform 0.3s ease;
+    }
+
+    /* Button hover/tap animation */
+    .work .desc .btns .btn:hover,
+    .work .desc .btns .btn:active {
+        background: #310ae0;
+        transform: translateY(-3px);
+    }
+
+
+    /* ============================= */
+    /* ABOUT ME IMAGE                */
+    /* ============================= */
+
+    /* Black & white by default */
+    .about img {
+        filter: grayscale(100%);
+        transition: filter 0.5s ease,
+                    transform 0.5s ease;
+    }
+
+    /* Color on hover/tap */
+    .about img:hover,
+    .about img:active {
+        filter: grayscale(0%);
+        transform: scale(1.05);
+    }
+
+}
+
+
+/* ================================= */
+/* SMALL MOBILE SCREENS - 480px      */
+/* ================================= */
+
+@media screen and (max-width: 480px) {
+
+    /* Project container */
+    .work .box-container {
+        margin: 1rem;
+        gap: 1.5rem;
+    }
+
+    /* Smaller project images - still colorful */
+    .work .box-container .box img {
+        height: 14rem;
+        filter: none;
+        transform: none;
+        transition: none;
+    }
+
+    /* Project title */
+    .work .box-container .box .content .tag {
+        height: 3.8rem;
+    }
+
+    .work .box-container .box .content .tag h3 {
+        font-size: 1.5rem;
+    }
+
+    /* Description */
+    .work .desc {
+        margin: 1rem;
+    }
+
+    .work .desc p {
+        font-size: 1.3rem;
+    }
+
+    /* Buttons */
+    .work .desc .btns {
+        gap: 0.8rem;
+    }
+
+    .work .desc .btns .btn {
+        padding: 1rem 1.5rem;
+        font-size: 1.3rem;
+    }
+
+}
